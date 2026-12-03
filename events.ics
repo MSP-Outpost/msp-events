@@ -6,1112 +6,1326 @@ NAME:MSP Outpost Events
 X-WR-CALNAME:MSP Outpost Events
 BEGIN:VEVENT
 UID:2fa161e2-8dd1-5058-a75d-4dae601a6145
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART:20261130T160000Z
 DTEND:20261204T203000Z
 TRANSP:TRANSPARENT
 SUMMARY:AWS re:Invent 2026
-URL:https://mspoutpost.com/community/events/aws-re-invent-2026
+URL:https://mspoutpost.com/community/events/aws-re-invent-2026?utm_source=m
+ sp_events_calendar&utm_medium=referral&utm_campaign=event_subscription
 LOCATION:Caesars Forum\, MGM Grand\, The Venetian\, Wynn and other Strip ve
  nues\, Las Vegas\, NV\, US
 DESCRIPTION:Event details and registration: https://mspoutpost.com/communit
- y/events/aws-re-invent-2026
+ y/events/aws-re-invent-2026?utm_source=msp_events_calendar&utm_medium=refe
+ rral&utm_campaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:87f9b570-6ab0-5ec5-aaf1-fd30e6866ce4
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART:20261201T230000Z
 DTEND:20261204T030000Z
 TRANSP:TRANSPARENT
 SUMMARY:CyberFOX SecureIT Summit December 2026
 URL:https://mspoutpost.com/community/events/cyberfox-secureit-summit-decemb
- er-2026
+ er-2026?utm_source=msp_events_calendar&utm_medium=referral&utm_campaign=ev
+ ent_subscription
 LOCATION:Tampa\, FL\, Tampa\, FL\, US
 DESCRIPTION:Event details and registration: https://mspoutpost.com/communit
- y/events/cyberfox-secureit-summit-december-2026
+ y/events/cyberfox-secureit-summit-december-2026?utm_source=msp_events_cale
+ ndar&utm_medium=referral&utm_campaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:b3671487-8c54-53e7-92b3-7d4843621d51
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART:20261208T223000Z
 DTEND:20261209T010000Z
 TRANSP:TRANSPARENT
 SUMMARY:New York MSP Dinner Meetup 2026
-URL:https://mspoutpost.com/community/events/new-york-msp-dinner-meetup
+URL:https://mspoutpost.com/community/events/new-york-msp-dinner-meetup?utm_
+ source=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscrip
+ tion
 LOCATION:New York\, NY\, New York\, NY\, US
 DESCRIPTION:Event details and registration: https://mspoutpost.com/communit
- y/events/new-york-msp-dinner-meetup
+ y/events/new-york-msp-dinner-meetup?utm_source=msp_events_calendar&utm_med
+ ium=referral&utm_campaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:287578d9-cb25-58e1-87b2-31d6140f5d24
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART:20261209T143000Z
 DTEND:20261209T200000Z
 TRANSP:TRANSPARENT
 SUMMARY:MSP Summit: AI Symposium 2026
-URL:https://mspoutpost.com/community/events/msp-summit-ai-symposium
+URL:https://mspoutpost.com/community/events/msp-summit-ai-symposium?utm_sou
+ rce=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscriptio
+ n
 LOCATION:Microsoft Technology Center\, Times Square\, New York\, NY\, US
 DESCRIPTION:Event details and registration: https://mspoutpost.com/communit
- y/events/msp-summit-ai-symposium
+ y/events/msp-summit-ai-symposium?utm_source=msp_events_calendar&utm_medium
+ =referral&utm_campaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:c80466f0-81e6-5e66-bf52-def9656ae9d4
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART:20261209T153000Z
 DTEND:20261210T011500Z
 TRANSP:TRANSPARENT
 SUMMARY:Microsoft AI Tour: Seattle 2026
-URL:https://mspoutpost.com/community/events/microsoft-ai-tour-seattle
+URL:https://mspoutpost.com/community/events/microsoft-ai-tour-seattle?utm_s
+ ource=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscript
+ ion
 LOCATION:Seattle\, WA\, Seattle\, WA\, US
 DESCRIPTION:Event details and registration: https://mspoutpost.com/communit
- y/events/microsoft-ai-tour-seattle
+ y/events/microsoft-ai-tour-seattle?utm_source=msp_events_calendar&utm_medi
+ um=referral&utm_campaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:efff8baf-ff05-5eb9-bb2c-fdd7401a9b58
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART:20261209T223000Z
 DTEND:20261210T010000Z
 TRANSP:TRANSPARENT
 SUMMARY:Charlotte MSP Dinner Meetup 2026
-URL:https://mspoutpost.com/community/events/charlotte-msp-dinner-meetup
+URL:https://mspoutpost.com/community/events/charlotte-msp-dinner-meetup?utm
+ _source=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscri
+ ption
 LOCATION:Charlotte\, NC\, Charlotte\, NC\, US
 DESCRIPTION:Event details and registration: https://mspoutpost.com/communit
- y/events/charlotte-msp-dinner-meetup
+ y/events/charlotte-msp-dinner-meetup?utm_source=msp_events_calendar&utm_me
+ dium=referral&utm_campaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:9bbc9efc-c16d-5364-99c8-b8b6ce30dc65
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 TRANSP:TRANSPARENT
 SUMMARY:Microsoft AI Tour: Utrecht 2026
-URL:https://mspoutpost.com/community/events/microsoft-ai-tour-utrecht
+URL:https://mspoutpost.com/community/events/microsoft-ai-tour-utrecht?utm_s
+ ource=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscript
+ ion
 LOCATION:Utrecht\, Netherlands\, Utrecht\, NL
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/microsoft-a
- i-tour-utrecht
+ i-tour-utrecht?utm_source=msp_events_calendar&utm_medium=referral&utm_camp
+ aign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:a88fdc55-733e-588b-a85a-c25abf393de3
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART:20261210T150000Z
 TRANSP:TRANSPARENT
 SUMMARY:GTIA From Ownership to What’s Next: Planning Your Post Sale Life 
  2026
 URL:https://mspoutpost.com/community/events/gtia-from-ownership-to-what-s-n
- ext-planning-your-post-sale-life
+ ext-planning-your-post-sale-life?utm_source=msp_events_calendar&utm_medium
+ =referral&utm_campaign=event_subscription
 LOCATION:Online
 DESCRIPTION:End time unavailable. Check the organizer's schedule.\nEvent de
  tails and registration: https://mspoutpost.com/community/events/gtia-from-
- ownership-to-what-s-next-planning-your-post-sale-life
+ ownership-to-what-s-next-planning-your-post-sale-life?utm_source=msp_event
+ s_calendar&utm_medium=referral&utm_campaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:45acf06c-1108-51e5-946c-1089d85e16b4
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART:20261210T223000Z
 DTEND:20261211T010000Z
 TRANSP:TRANSPARENT
 SUMMARY:Atlanta MSP Dinner Meetup 2026
-URL:https://mspoutpost.com/community/events/atlanta-msp-dinner-meetup
+URL:https://mspoutpost.com/community/events/atlanta-msp-dinner-meetup?utm_s
+ ource=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscript
+ ion
 LOCATION:Atlanta\, GA\, Atlanta\, GA\, US
 DESCRIPTION:Event details and registration: https://mspoutpost.com/communit
- y/events/atlanta-msp-dinner-meetup
+ y/events/atlanta-msp-dinner-meetup?utm_source=msp_events_calendar&utm_medi
+ um=referral&utm_campaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:c733772a-8c9d-59d0-bf14-428fd1aa839a
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 TRANSP:TRANSPARENT
 SUMMARY:Microsoft AI Tour: Toronto 2027
-URL:https://mspoutpost.com/community/events/microsoft-ai-tour-toronto
+URL:https://mspoutpost.com/community/events/microsoft-ai-tour-toronto?utm_s
+ ource=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscript
+ ion
 LOCATION:Toronto\, ON\, Toronto\, ON\, CA
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/microsoft-a
- i-tour-toronto
+ i-tour-toronto?utm_source=msp_events_calendar&utm_medium=referral&utm_camp
+ aign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:a24a8286-92c9-5ec1-bdd5-96960fe47454
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 TRANSP:TRANSPARENT
 SUMMARY:Microsoft AI Tour: Madrid 2027
-URL:https://mspoutpost.com/community/events/microsoft-ai-tour-madrid
+URL:https://mspoutpost.com/community/events/microsoft-ai-tour-madrid?utm_so
+ urce=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscripti
+ on
 LOCATION:Madrid\, Spain\, Madrid\, ES
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/microsoft-a
- i-tour-madrid
+ i-tour-madrid?utm_source=msp_events_calendar&utm_medium=referral&utm_campa
+ ign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:77190a21-fc08-52bf-8824-321d372bf8ef
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 TRANSP:TRANSPARENT
 SUMMARY:Microsoft AI Tour: Taipei 2027
-URL:https://mspoutpost.com/community/events/microsoft-ai-tour-taipei
+URL:https://mspoutpost.com/community/events/microsoft-ai-tour-taipei?utm_so
+ urce=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscripti
+ on
 LOCATION:Taipei\, Taiwan\, Taipei\, TW
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/microsoft-a
- i-tour-taipei
+ i-tour-taipei?utm_source=msp_events_calendar&utm_medium=referral&utm_campa
+ ign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:c7a760a0-2eee-51a8-baeb-a981a563732c
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270122
 TRANSP:TRANSPARENT
 SUMMARY:The 20 MSP Summit 2027
-URL:https://mspoutpost.com/community/events/the-20-msp-summit-2027
+URL:https://mspoutpost.com/community/events/the-20-msp-summit-2027?utm_sour
+ ce=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscription
 LOCATION:The 20 HQ\, Plano\, TX\, US
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/the-20-msp-
- summit-2027
+ summit-2027?utm_source=msp_events_calendar&utm_medium=referral&utm_campaig
+ n=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:4bef9972-25b7-59af-b47d-c628e720c682
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART:20270120T123000Z
 DTEND:20270122T220000Z
 TRANSP:TRANSPARENT
 SUMMARY:GROWCON 2027
-URL:https://mspoutpost.com/community/events/growcon-2027
+URL:https://mspoutpost.com/community/events/growcon-2027?utm_source=msp_eve
+ nts_calendar&utm_medium=referral&utm_campaign=event_subscription
 LOCATION:Marketopia HQ\, Pinellas Park\, FL\, US
 DESCRIPTION:Event details and registration: https://mspoutpost.com/communit
- y/events/growcon-2027
+ y/events/growcon-2027?utm_source=msp_events_calendar&utm_medium=referral&u
+ tm_campaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:2b285f2f-caaa-5366-a685-529c3dac87ea
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270128
 TRANSP:TRANSPARENT
 SUMMARY:ChannelPro DEFEND: Orlando 2027
-URL:https://mspoutpost.com/community/events/channelpro-defend-orlando-2027
+URL:https://mspoutpost.com/community/events/channelpro-defend-orlando-2027?
+ utm_source=msp_events_calendar&utm_medium=referral&utm_campaign=event_subs
+ cription
 LOCATION:DoubleTree by Hilton Orlando Theme Park Resort\, Orlando\, FL\, US
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/channelpro-
- defend-orlando-2027
+ defend-orlando-2027?utm_source=msp_events_calendar&utm_medium=referral&utm
+ _campaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:243bb81d-4207-5040-bcb4-7a2297183343
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 TRANSP:TRANSPARENT
 SUMMARY:Microsoft AI Tour: Chicago 2027
-URL:https://mspoutpost.com/community/events/microsoft-ai-tour-chicago
+URL:https://mspoutpost.com/community/events/microsoft-ai-tour-chicago?utm_s
+ ource=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscript
+ ion
 LOCATION:Chicago\, IL\, Chicago\, IL\, US
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/microsoft-a
- i-tour-chicago
+ i-tour-chicago?utm_source=msp_events_calendar&utm_medium=referral&utm_camp
+ aign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:d6c0845f-daa1-58e1-977c-d306a8b688e9
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART:20270202T160000Z
 DTEND:20270205T230000Z
 TRANSP:TRANSPARENT
 SUMMARY:Right of Boom 2027
-URL:https://mspoutpost.com/community/events/right-of-boom-2027
+URL:https://mspoutpost.com/community/events/right-of-boom-2027?utm_source=m
+ sp_events_calendar&utm_medium=referral&utm_campaign=event_subscription
 LOCATION:MGM Grand\, Las Vegas\, NV\, US
 DESCRIPTION:Event details and registration: https://mspoutpost.com/communit
- y/events/right-of-boom-2027
+ y/events/right-of-boom-2027?utm_source=msp_events_calendar&utm_medium=refe
+ rral&utm_campaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:a08aecf3-b587-5d35-83bf-0c86c396d265
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 TRANSP:TRANSPARENT
 SUMMARY:Microsoft AI Tour: Sydney 2027
-URL:https://mspoutpost.com/community/events/microsoft-ai-tour-sydney
+URL:https://mspoutpost.com/community/events/microsoft-ai-tour-sydney?utm_so
+ urce=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscripti
+ on
 LOCATION:Sydney\, Australia\, Sydney\, NSW\, AU
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/microsoft-a
- i-tour-sydney
+ i-tour-sydney?utm_source=msp_events_calendar&utm_medium=referral&utm_campa
+ ign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:047aee9a-2814-5dc9-8dde-b24dd4ad6664
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART:20270204T220000Z
 DTEND:20270205T040000Z
 TRANSP:TRANSPARENT
 SUMMARY:Canada’s 50 Best Managed IT Companies\, Reseller Choice and Women
   in Tech Awards 2027
 URL:https://mspoutpost.com/community/events/canada-s-50-best-managed-it-com
- panies-reseller-choice-and-women-in-tech-awards
+ panies-reseller-choice-and-women-in-tech-awards?utm_source=msp_events_cale
+ ndar&utm_medium=referral&utm_campaign=event_subscription
 LOCATION:The Old Mill Toronto\, Toronto\, ON\, CA
 DESCRIPTION:Event details and registration: https://mspoutpost.com/communit
  y/events/canada-s-50-best-managed-it-companies-reseller-choice-and-women-i
- n-tech-awards
+ n-tech-awards?utm_source=msp_events_calendar&utm_medium=referral&utm_campa
+ ign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:936cd24b-cb95-5763-ba84-acfc463b6fdf
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART:20270209T130000Z
 DTEND:20270211T200000Z
 TRANSP:TRANSPARENT
 SUMMARY:MSP Expo 2027
-URL:https://mspoutpost.com/community/events/msp-expo-2027
+URL:https://mspoutpost.com/community/events/msp-expo-2027?utm_source=msp_ev
+ ents_calendar&utm_medium=referral&utm_campaign=event_subscription
 LOCATION:Broward County Convention Center\, Fort Lauderdale\, FL\, US
 DESCRIPTION:Event details and registration: https://mspoutpost.com/communit
- y/events/msp-expo-2027
+ y/events/msp-expo-2027?utm_source=msp_events_calendar&utm_medium=referral&
+ utm_campaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:90495a31-2775-5ba2-8884-1501c20a82cc
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 TRANSP:TRANSPARENT
 SUMMARY:Microsoft AI Tour: Johannesburg 2027
-URL:https://mspoutpost.com/community/events/microsoft-ai-tour-johannesburg
+URL:https://mspoutpost.com/community/events/microsoft-ai-tour-johannesburg?
+ utm_source=msp_events_calendar&utm_medium=referral&utm_campaign=event_subs
+ cription
 LOCATION:Johannesburg\, South Africa\, Johannesburg\, ZA
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/microsoft-a
- i-tour-johannesburg
+ i-tour-johannesburg?utm_source=msp_events_calendar&utm_medium=referral&utm
+ _campaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:b86490f5-10e7-5b4a-ac48-03bed80e3e32
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 TRANSP:TRANSPARENT
 SUMMARY:Microsoft AI Tour: Mumbai 2027
-URL:https://mspoutpost.com/community/events/microsoft-ai-tour-mumbai
+URL:https://mspoutpost.com/community/events/microsoft-ai-tour-mumbai?utm_so
+ urce=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscripti
+ on
 LOCATION:Mumbai\, India\, Mumbai\, IN
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/microsoft-a
- i-tour-mumbai
+ i-tour-mumbai?utm_source=msp_events_calendar&utm_medium=referral&utm_campa
+ ign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:ccebaeea-1cad-59ba-9af2-97726a76c113
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 TRANSP:TRANSPARENT
 SUMMARY:Microsoft AI Tour: Bengaluru 2027
-URL:https://mspoutpost.com/community/events/microsoft-ai-tour-bengaluru
+URL:https://mspoutpost.com/community/events/microsoft-ai-tour-bengaluru?utm
+ _source=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscri
+ ption
 LOCATION:Bengaluru\, India\, Bengaluru\, IN
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/microsoft-a
- i-tour-bengaluru
+ i-tour-bengaluru?utm_source=msp_events_calendar&utm_medium=referral&utm_ca
+ mpaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:3f51e2b0-b089-55ba-ae91-83ce3d3bf1a0
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART:20270216T170000Z
 TRANSP:TRANSPARENT
 SUMMARY:ChannelPro DEEP DIVE: Cybersecurity in the Age of AI 2027
 URL:https://mspoutpost.com/community/events/channelpro-deep-dive-cybersecur
- ity-in-the-age-of-ai
+ ity-in-the-age-of-ai?utm_source=msp_events_calendar&utm_medium=referral&ut
+ m_campaign=event_subscription
 LOCATION:Online
 DESCRIPTION:End time unavailable. Check the organizer's schedule.\nEvent de
  tails and registration: https://mspoutpost.com/community/events/channelpro
- -deep-dive-cybersecurity-in-the-age-of-ai
+ -deep-dive-cybersecurity-in-the-age-of-ai?utm_source=msp_events_calendar&u
+ tm_medium=referral&utm_campaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:353a4504-f5f1-5fd6-846e-f08ebd805aeb
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270220
 TRANSP:TRANSPARENT
 SUMMARY:Zero Trust World 2027
-URL:https://mspoutpost.com/community/events/zero-trust-world-2027
+URL:https://mspoutpost.com/community/events/zero-trust-world-2027?utm_sourc
+ e=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscription
 LOCATION:Loews Universal Orlando Resort\, Orlando\, FL\, US
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/zero-trust-
- world-2027
+ world-2027?utm_source=msp_events_calendar&utm_medium=referral&utm_campaign
+ =event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:3629fcb1-5cd0-5f81-a89e-d2737343b0d7
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 TRANSP:TRANSPARENT
 SUMMARY:CanIT onTour: Ottawa 2027
-URL:https://mspoutpost.com/community/events/canit-ontour-ottawa
+URL:https://mspoutpost.com/community/events/canit-ontour-ottawa?utm_source=
+ msp_events_calendar&utm_medium=referral&utm_campaign=event_subscription
 LOCATION:Ottawa\, ON\, Ottawa\, ON\, CA
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/canit-ontou
- r-ottawa
+ r-ottawa?utm_source=msp_events_calendar&utm_medium=referral&utm_campaign=e
+ vent_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:4ae4a882-2c6e-5798-a7ba-1cb7f9919596
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 TRANSP:TRANSPARENT
 SUMMARY:Microsoft AI Tour: Milan 2027
-URL:https://mspoutpost.com/community/events/microsoft-ai-tour-milan
+URL:https://mspoutpost.com/community/events/microsoft-ai-tour-milan?utm_sou
+ rce=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscriptio
+ n
 LOCATION:Milan\, Italy\, Milan\, IT
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/microsoft-a
- i-tour-milan
+ i-tour-milan?utm_source=msp_events_calendar&utm_medium=referral&utm_campai
+ gn=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:55bdfb6a-896e-533a-8adb-6af0d638197d
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270304
 TRANSP:TRANSPARENT
 SUMMARY:IT Nation Connect Europe 2027
-URL:https://mspoutpost.com/community/events/it-nation-connect-europe-2027
+URL:https://mspoutpost.com/community/events/it-nation-connect-europe-2027?u
+ tm_source=msp_events_calendar&utm_medium=referral&utm_campaign=event_subsc
+ ription
 LOCATION:London\, United Kingdom\, London\, GB
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/it-nation-c
- onnect-europe-2027
+ onnect-europe-2027?utm_source=msp_events_calendar&utm_medium=referral&utm_
+ campaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:082ad8e1-561c-5ea7-b701-03439c995029
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270304
 TRANSP:TRANSPARENT
 SUMMARY:ChannelPro LIVE: Nashville 2027
-URL:https://mspoutpost.com/community/events/channelpro-live-nashville
+URL:https://mspoutpost.com/community/events/channelpro-live-nashville?utm_s
+ ource=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscript
+ ion
 LOCATION:Sheraton Music City Nashville Airport\, Nashville\, TN\, US
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/channelpro-
- live-nashville
+ live-nashville?utm_source=msp_events_calendar&utm_medium=referral&utm_camp
+ aign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:6aac0856-ff8d-54ff-b6e0-18fba922580f
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270310
 TRANSP:TRANSPARENT
 SUMMARY:XChange March 2027
-URL:https://mspoutpost.com/community/events/xchange-march-2027
+URL:https://mspoutpost.com/community/events/xchange-march-2027?utm_source=m
+ sp_events_calendar&utm_medium=referral&utm_campaign=event_subscription
 LOCATION:Arlington\, TX\, Arlington\, TX\, US
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/xchange-mar
- ch-2027
+ ch-2027?utm_source=msp_events_calendar&utm_medium=referral&utm_campaign=ev
+ ent_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:97cef085-9926-50be-b383-b9bd604b72e1
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270311
 TRANSP:TRANSPARENT
 SUMMARY:GTIA North America Community and Councils Forum and Spotlight Award
  s 2027
 URL:https://mspoutpost.com/community/events/gtia-north-america-community-an
- d-councils-forum-and-spotlight-awards-2027
+ d-councils-forum-and-spotlight-awards-2027?utm_source=msp_events_calendar&
+ utm_medium=referral&utm_campaign=event_subscription
 LOCATION:Chicago Marriott Downtown Magnificent Mile\, Chicago\, IL\, US
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/gtia-north-
- america-community-and-councils-forum-and-spotlight-awards-2027
+ america-community-and-councils-forum-and-spotlight-awards-2027?utm_source=
+ msp_events_calendar&utm_medium=referral&utm_campaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:a9b67e3b-1ae2-555a-87a4-20a31f6b1b21
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270317
 TRANSP:TRANSPARENT
 SUMMARY:Pax8 Beyond APAC 2027
-URL:https://mspoutpost.com/community/events/pax8-beyond-apac-2027
+URL:https://mspoutpost.com/community/events/pax8-beyond-apac-2027?utm_sourc
+ e=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscription
 LOCATION:Hyatt Regency Sydney\, Sydney\, NSW\, AU
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/pax8-beyond
- -apac-2027
+ -apac-2027?utm_source=msp_events_calendar&utm_medium=referral&utm_campaign
+ =event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:998a726b-0a46-5e73-81ec-d962bb5b1724
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270319
 TRANSP:TRANSPARENT
 SUMMARY:Channel Partners Conference & Expo 2027
 URL:https://mspoutpost.com/community/events/channel-partners-conference-exp
- o-2027
+ o-2027?utm_source=msp_events_calendar&utm_medium=referral&utm_campaign=eve
+ nt_subscription
 LOCATION:The Venetian\, Las Vegas\, NV\, US
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/channel-par
- tners-conference-expo-2027
+ tners-conference-expo-2027?utm_source=msp_events_calendar&utm_medium=refer
+ ral&utm_campaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:6700ec7e-ee66-5f45-8926-efd7098c0e3c
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270318
 TRANSP:TRANSPARENT
 SUMMARY:NerdioCon 2027
-URL:https://mspoutpost.com/community/events/nerdiocon-2027
+URL:https://mspoutpost.com/community/events/nerdiocon-2027?utm_source=msp_e
+ vents_calendar&utm_medium=referral&utm_campaign=event_subscription
 LOCATION:Fort Lauderdale\, FL\, Fort Lauderdale\, FL\, US
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/nerdiocon-2
- 027
+ 027?utm_source=msp_events_calendar&utm_medium=referral&utm_campaign=event_
+ subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:46256f7f-6af4-56e0-adf6-e64cdc4ae1df
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
 TRANSP:TRANSPARENT
 SUMMARY:Microsoft AI Tour: Shanghai 2027
-URL:https://mspoutpost.com/community/events/microsoft-ai-tour-shanghai
+URL:https://mspoutpost.com/community/events/microsoft-ai-tour-shanghai?utm_
+ source=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscrip
+ tion
 LOCATION:Shanghai\, China\, Shanghai\, CN
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/microsoft-a
- i-tour-shanghai
+ i-tour-shanghai?utm_source=msp_events_calendar&utm_medium=referral&utm_cam
+ paign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:1025b17f-3567-5ce4-b750-4af13bc86d2e
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
 TRANSP:TRANSPARENT
 SUMMARY:Microsoft AI Tour: Stockholm 2027
-URL:https://mspoutpost.com/community/events/microsoft-ai-tour-stockholm
+URL:https://mspoutpost.com/community/events/microsoft-ai-tour-stockholm?utm
+ _source=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscri
+ ption
 LOCATION:Stockholm\, Sweden\, Stockholm\, SE
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/microsoft-a
- i-tour-stockholm
+ i-tour-stockholm?utm_source=msp_events_calendar&utm_medium=referral&utm_ca
+ mpaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:262bec19-baf0-51ff-9a98-29dd786db748
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 TRANSP:TRANSPARENT
 SUMMARY:CanIT onTour: Vancouver 2027
-URL:https://mspoutpost.com/community/events/canit-ontour-vancouver
+URL:https://mspoutpost.com/community/events/canit-ontour-vancouver?utm_sour
+ ce=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscription
 LOCATION:Vancouver\, BC\, Vancouver\, BC\, CA
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/canit-ontou
- r-vancouver
+ r-vancouver?utm_source=msp_events_calendar&utm_medium=referral&utm_campaig
+ n=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:3404f39c-b6ed-512e-b585-0fd082c301cd
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
 TRANSP:TRANSPARENT
 SUMMARY:Microsoft AI Tour: New York City 2027
 URL:https://mspoutpost.com/community/events/microsoft-ai-tour-new-york-city
+ ?utm_source=msp_events_calendar&utm_medium=referral&utm_campaign=event_sub
+ scription
 LOCATION:New York City\, NY\, New York City\, NY\, US
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/microsoft-a
- i-tour-new-york-city
+ i-tour-new-york-city?utm_source=msp_events_calendar&utm_medium=referral&ut
+ m_campaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:758ded03-6f0c-5e36-ad6b-140cde3ac98c
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270325
 TRANSP:TRANSPARENT
 SUMMARY:Microsoft AI Tour: São Paulo 2027
-URL:https://mspoutpost.com/community/events/microsoft-ai-tour-sao-paulo
+URL:https://mspoutpost.com/community/events/microsoft-ai-tour-sao-paulo?utm
+ _source=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscri
+ ption
 LOCATION:São Paulo\, Brazil\, São Paulo\, BR
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/microsoft-a
- i-tour-sao-paulo
+ i-tour-sao-paulo?utm_source=msp_events_calendar&utm_medium=referral&utm_ca
+ mpaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:0987b4bd-83b6-59c6-8768-a0f293957f12
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART:20270406T160000Z
 TRANSP:TRANSPARENT
 SUMMARY:ChannelPro DEEP DIVE: Perfecting Your Tool Stack 2027
 URL:https://mspoutpost.com/community/events/channelpro-deep-dive-perfecting
- -your-tool-stack
+ -your-tool-stack?utm_source=msp_events_calendar&utm_medium=referral&utm_ca
+ mpaign=event_subscription
 LOCATION:Online
 DESCRIPTION:End time unavailable. Check the organizer's schedule.\nEvent de
  tails and registration: https://mspoutpost.com/community/events/channelpro
- -deep-dive-perfecting-your-tool-stack
+ -deep-dive-perfecting-your-tool-stack?utm_source=msp_events_calendar&utm_m
+ edium=referral&utm_campaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:f9994364-193c-50ee-803a-41e296b01a14
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
 TRANSP:TRANSPARENT
 SUMMARY:Microsoft AI Tour: Riyadh 2027
-URL:https://mspoutpost.com/community/events/microsoft-ai-tour-riyadh
+URL:https://mspoutpost.com/community/events/microsoft-ai-tour-riyadh?utm_so
+ urce=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscripti
+ on
 LOCATION:Riyadh\, Saudi Arabia\, Riyadh\, SA
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/microsoft-a
- i-tour-riyadh
+ i-tour-riyadh?utm_source=msp_events_calendar&utm_medium=referral&utm_campa
+ ign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:97162186-7c19-595f-b52b-f4bc22ddcaaa
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270415
 TRANSP:TRANSPARENT
 SUMMARY:ChannelPro LIVE: Chicago 2027
-URL:https://mspoutpost.com/community/events/channelpro-live-chicago
+URL:https://mspoutpost.com/community/events/channelpro-live-chicago?utm_sou
+ rce=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscriptio
+ n
 LOCATION:Hilton Chicago/Oak Brook Hills Resort\, Oak Brook\, IL\, US
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/channelpro-
- live-chicago
+ live-chicago?utm_source=msp_events_calendar&utm_medium=referral&utm_campai
+ gn=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:26c138bd-8ec8-5ad8-bb4d-3b66c947930b
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270416
 TRANSP:TRANSPARENT
 SUMMARY:Google Cloud Next 2027
-URL:https://mspoutpost.com/community/events/google-cloud-next-2027
+URL:https://mspoutpost.com/community/events/google-cloud-next-2027?utm_sour
+ ce=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscription
 LOCATION:Mandalay Bay Convention Center\, Las Vegas\, NV\, US
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/google-clou
- d-next-2027
+ d-next-2027?utm_source=msp_events_calendar&utm_medium=referral&utm_campaig
+ n=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:3f64aaa3-0e9a-57d3-9af7-41e55d0d1fe1
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
 TRANSP:TRANSPARENT
 SUMMARY:Microsoft AI Tour: Seoul 2027
-URL:https://mspoutpost.com/community/events/microsoft-ai-tour-seoul
+URL:https://mspoutpost.com/community/events/microsoft-ai-tour-seoul?utm_sou
+ rce=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscriptio
+ n
 LOCATION:Seoul\, South Korea\, Seoul\, KR
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/microsoft-a
- i-tour-seoul
+ i-tour-seoul?utm_source=msp_events_calendar&utm_medium=referral&utm_campai
+ gn=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:632291fc-ec2b-5a35-8fb1-40ef01990bd8
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 TRANSP:TRANSPARENT
 SUMMARY:Microsoft AI Tour: Tokyo 2027
-URL:https://mspoutpost.com/community/events/microsoft-ai-tour-tokyo
+URL:https://mspoutpost.com/community/events/microsoft-ai-tour-tokyo?utm_sou
+ rce=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscriptio
+ n
 LOCATION:Tokyo\, Japan\, Tokyo\, JP
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/microsoft-a
- i-tour-tokyo
+ i-tour-tokyo?utm_source=msp_events_calendar&utm_medium=referral&utm_campai
+ gn=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:b00e7eb5-a259-5cc6-be7e-a18c918b5021
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
 TRANSP:TRANSPARENT
 SUMMARY:Microsoft AI Tour: Zurich 2027
-URL:https://mspoutpost.com/community/events/microsoft-ai-tour-zurich
+URL:https://mspoutpost.com/community/events/microsoft-ai-tour-zurich?utm_so
+ urce=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscripti
+ on
 LOCATION:Zurich\, Switzerland\, Zurich\, CH
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/microsoft-a
- i-tour-zurich
+ i-tour-zurich?utm_source=msp_events_calendar&utm_medium=referral&utm_campa
+ ign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:94280941-b005-519b-afe2-abb5743ae801
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 TRANSP:TRANSPARENT
 SUMMARY:CanIT onTour: Edmonton 2027
-URL:https://mspoutpost.com/community/events/canit-ontour-edmonton
+URL:https://mspoutpost.com/community/events/canit-ontour-edmonton?utm_sourc
+ e=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscription
 LOCATION:Edmonton\, AB\, Edmonton\, AB\, CA
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/canit-ontou
- r-edmonton
+ r-edmonton?utm_source=msp_events_calendar&utm_medium=referral&utm_campaign
+ =event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:f6813abd-17cd-5640-a484-bf26c20fd328
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
 TRANSP:TRANSPARENT
 SUMMARY:Microsoft AI Tour: Jakarta 2027
-URL:https://mspoutpost.com/community/events/microsoft-ai-tour-jakarta
+URL:https://mspoutpost.com/community/events/microsoft-ai-tour-jakarta?utm_s
+ ource=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscript
+ ion
 LOCATION:Jakarta\, Indonesia\, Jakarta\, ID
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/microsoft-a
- i-tour-jakarta
+ i-tour-jakarta?utm_source=msp_events_calendar&utm_medium=referral&utm_camp
+ aign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:05b8d1d0-7f2c-53bd-8b1f-212df42204ab
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270429
 TRANSP:TRANSPARENT
 SUMMARY:Kaseya Connect 2027
-URL:https://mspoutpost.com/community/events/kaseya-connect-2027
+URL:https://mspoutpost.com/community/events/kaseya-connect-2027?utm_source=
+ msp_events_calendar&utm_medium=referral&utm_campaign=event_subscription
 LOCATION:Mandalay Bay\, Las Vegas\, NV\, US
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/kaseya-conn
- ect-2027
+ ect-2027?utm_source=msp_events_calendar&utm_medium=referral&utm_campaign=e
+ vent_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:54584d9a-985b-5a1e-a970-1f643ae589ec
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 TRANSP:TRANSPARENT
 SUMMARY:Microsoft AI Tour: Miami 2027
-URL:https://mspoutpost.com/community/events/microsoft-ai-tour-miami
+URL:https://mspoutpost.com/community/events/microsoft-ai-tour-miami?utm_sou
+ rce=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscriptio
+ n
 LOCATION:Miami\, FL\, Miami\, FL\, US
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/microsoft-a
- i-tour-miami
+ i-tour-miami?utm_source=msp_events_calendar&utm_medium=referral&utm_campai
+ gn=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:52954342-f29d-565b-88c9-88089afc15ad
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
 TRANSP:TRANSPARENT
 SUMMARY:Microsoft AI Tour: Copenhagen 2027
-URL:https://mspoutpost.com/community/events/microsoft-ai-tour-copenhagen
+URL:https://mspoutpost.com/community/events/microsoft-ai-tour-copenhagen?ut
+ m_source=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscr
+ iption
 LOCATION:Copenhagen\, Denmark\, Copenhagen\, DK
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/microsoft-a
- i-tour-copenhagen
+ i-tour-copenhagen?utm_source=msp_events_calendar&utm_medium=referral&utm_c
+ ampaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:4bd521ad-f0ba-55a1-95f3-71472065db24
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270503
 DTEND;VALUE=DATE:20270505
 TRANSP:TRANSPARENT
 SUMMARY:ChannelPro DEFEND: New Jersey 2027
 URL:https://mspoutpost.com/community/events/channelpro-defend-new-jersey-20
- 27
+ 27?utm_source=msp_events_calendar&utm_medium=referral&utm_campaign=event_s
+ ubscription
 LOCATION:Teaneck Marriott at Glenpointe\, Teaneck\, NJ\, US
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/channelpro-
- defend-new-jersey-2027
+ defend-new-jersey-2027?utm_source=msp_events_calendar&utm_medium=referral&
+ utm_campaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:3f837dc5-56a0-5c5b-b7ce-cab84c0fc061
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART:20270504T160000Z
 DTEND:20270506T234500Z
 TRANSP:TRANSPARENT
 SUMMARY:Microsoft 365 Community Conference 2027
 URL:https://mspoutpost.com/community/events/microsoft-365-community-confere
- nce-2027
+ nce-2027?utm_source=msp_events_calendar&utm_medium=referral&utm_campaign=e
+ vent_subscription
 LOCATION:Las Vegas\, NV\, Las Vegas\, NV\, US
 DESCRIPTION:Event details and registration: https://mspoutpost.com/communit
- y/events/microsoft-365-community-conference-2027
+ y/events/microsoft-365-community-conference-2027?utm_source=msp_events_cal
+ endar&utm_medium=referral&utm_campaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:a3992ad0-3d78-5e0f-97db-782d06f6afa6
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270506
 DTEND;VALUE=DATE:20270507
 TRANSP:TRANSPARENT
 SUMMARY:CanIT onTour: Toronto 2027
-URL:https://mspoutpost.com/community/events/canit-ontour-toronto
+URL:https://mspoutpost.com/community/events/canit-ontour-toronto?utm_source
+ =msp_events_calendar&utm_medium=referral&utm_campaign=event_subscription
 LOCATION:Toronto\, ON\, Toronto\, ON\, CA
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/canit-ontou
- r-toronto
+ r-toronto?utm_source=msp_events_calendar&utm_medium=referral&utm_campaign=
+ event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:e06ae87b-a268-536b-9c92-1c227549607a
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART:20270519T083000Z
 DTEND:20270520T153000Z
 TRANSP:TRANSPARENT
 SUMMARY:MSP Show 2027
-URL:https://mspoutpost.com/community/events/msp-show-2027
+URL:https://mspoutpost.com/community/events/msp-show-2027?utm_source=msp_ev
+ ents_calendar&utm_medium=referral&utm_campaign=event_subscription
 LOCATION:ExCeL London\, London\, GB
 DESCRIPTION:Event details and registration: https://mspoutpost.com/communit
- y/events/msp-show-2027
+ y/events/msp-show-2027?utm_source=msp_events_calendar&utm_medium=referral&
+ utm_campaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:52af417c-45d8-5390-88c5-15e71f94424d
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270526
 TRANSP:TRANSPARENT
 SUMMARY:MSPGeekCon 2027
-URL:https://mspoutpost.com/community/events/mspgeekcon-2027
+URL:https://mspoutpost.com/community/events/mspgeekcon-2027?utm_source=msp_
+ events_calendar&utm_medium=referral&utm_campaign=event_subscription
 LOCATION:Rosen Plaza\, Orlando\, FL\, US
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/mspgeekcon-
- 2027
+ 2027?utm_source=msp_events_calendar&utm_medium=referral&utm_campaign=event
+ _subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:f42b22f7-144f-52d5-bb3c-14038595cb29
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270528
 TRANSP:TRANSPARENT
 SUMMARY:Dell Technologies World 2027
-URL:https://mspoutpost.com/community/events/dell-technologies-world-2027
+URL:https://mspoutpost.com/community/events/dell-technologies-world-2027?ut
+ m_source=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscr
+ iption
 LOCATION:Las Vegas\, NV\, Las Vegas\, NV\, US
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/dell-techno
- logies-world-2027
+ logies-world-2027?utm_source=msp_events_calendar&utm_medium=referral&utm_c
+ ampaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:dc722d38-5ed3-5700-b3c1-61242612e4f7
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270526
 TRANSP:TRANSPARENT
 SUMMARY:Microsoft AI Tour: Montreal 2027
-URL:https://mspoutpost.com/community/events/microsoft-ai-tour-montreal
+URL:https://mspoutpost.com/community/events/microsoft-ai-tour-montreal?utm_
+ source=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscrip
+ tion
 LOCATION:Montreal\, QC\, Montreal\, QC\, CA
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/microsoft-a
- i-tour-montreal
+ i-tour-montreal?utm_source=msp_events_calendar&utm_medium=referral&utm_cam
+ paign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:f5e3b9bf-760c-5623-a70f-6ffd3b5b49a9
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
 TRANSP:TRANSPARENT
 SUMMARY:Microsoft AI Tour: Brussels 2027
-URL:https://mspoutpost.com/community/events/microsoft-ai-tour-brussels
+URL:https://mspoutpost.com/community/events/microsoft-ai-tour-brussels?utm_
+ source=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscrip
+ tion
 LOCATION:Brussels\, Belgium\, Brussels\, BE
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/microsoft-a
- i-tour-brussels
+ i-tour-brussels?utm_source=msp_events_calendar&utm_medium=referral&utm_cam
+ paign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:9b2684c2-6bc8-561f-89f7-e2575aa071d2
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART:20270601T160000Z
 TRANSP:TRANSPARENT
 SUMMARY:ChannelPro DEEP DIVE: The Most Profitable Cybersecurity Services in
   2027
 URL:https://mspoutpost.com/community/events/channelpro-deep-dive-the-most-p
- rofitable-cybersecurity-services-in-2027
+ rofitable-cybersecurity-services-in-2027?utm_source=msp_events_calendar&ut
+ m_medium=referral&utm_campaign=event_subscription
 LOCATION:Online
 DESCRIPTION:End time unavailable. Check the organizer's schedule.\nEvent de
  tails and registration: https://mspoutpost.com/community/events/channelpro
- -deep-dive-the-most-profitable-cybersecurity-services-in-2027
+ -deep-dive-the-most-profitable-cybersecurity-services-in-2027?utm_source=m
+ sp_events_calendar&utm_medium=referral&utm_campaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:709eeee0-8f86-5140-8915-4fd34aba7344
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270603
 TRANSP:TRANSPARENT
 SUMMARY:Microsoft AI Tour: Houston 2027
-URL:https://mspoutpost.com/community/events/microsoft-ai-tour-houston
+URL:https://mspoutpost.com/community/events/microsoft-ai-tour-houston?utm_s
+ ource=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscript
+ ion
 LOCATION:Houston\, TX\, Houston\, TX\, US
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/microsoft-a
- i-tour-houston
+ i-tour-houston?utm_source=msp_events_calendar&utm_medium=referral&utm_camp
+ aign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:92235839-8833-5f48-954f-a643065d036b
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270602
 DTEND;VALUE=DATE:20270603
 TRANSP:TRANSPARENT
 SUMMARY:Microsoft AI Tour: Tel Aviv 2027
-URL:https://mspoutpost.com/community/events/microsoft-ai-tour-tel-aviv
+URL:https://mspoutpost.com/community/events/microsoft-ai-tour-tel-aviv?utm_
+ source=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscrip
+ tion
 LOCATION:Tel Aviv\, Israel\, Tel Aviv\, IL
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/microsoft-a
- i-tour-tel-aviv
+ i-tour-tel-aviv?utm_source=msp_events_calendar&utm_medium=referral&utm_cam
+ paign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:a19062b3-92f2-5ba9-8430-39dc7c881db6
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270611
 TRANSP:TRANSPARENT
 SUMMARY:Cisco Live 2027
-URL:https://mspoutpost.com/community/events/cisco-live-2027
+URL:https://mspoutpost.com/community/events/cisco-live-2027?utm_source=msp_
+ events_calendar&utm_medium=referral&utm_campaign=event_subscription
 LOCATION:Las Vegas\, NV\, Las Vegas\, NV\, US
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/cisco-live-
- 2027
+ 2027?utm_source=msp_events_calendar&utm_medium=referral&utm_campaign=event
+ _subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:106c4db7-7554-552c-bbf5-31a9d7a32eab
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270606
 DTEND;VALUE=DATE:20270609
 TRANSP:TRANSPARENT
 SUMMARY:Pax8 Beyond 2027
-URL:https://mspoutpost.com/community/events/pax8-beyond-2027
+URL:https://mspoutpost.com/community/events/pax8-beyond-2027?utm_source=msp
+ _events_calendar&utm_medium=referral&utm_campaign=event_subscription
 LOCATION:Gaylord Pacific Resort & Convention Center\, Chula Vista\, CA\, US
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/pax8-beyond
- -2027
+ -2027?utm_source=msp_events_calendar&utm_medium=referral&utm_campaign=even
+ t_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:6bb27608-1e99-5095-bdac-633e2ebb6848
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270615
 DTEND;VALUE=DATE:20270616
 TRANSP:TRANSPARENT
 SUMMARY:Microsoft AI Tour: Atlanta 2027
-URL:https://mspoutpost.com/community/events/microsoft-ai-tour-atlanta
+URL:https://mspoutpost.com/community/events/microsoft-ai-tour-atlanta?utm_s
+ ource=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscript
+ ion
 LOCATION:Atlanta\, GA\, Atlanta\, GA\, US
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/microsoft-a
- i-tour-atlanta
+ i-tour-atlanta?utm_source=msp_events_calendar&utm_medium=referral&utm_camp
+ aign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:49e20948-caf3-5cc9-9365-4ea52ddd6516
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270617
 DTEND;VALUE=DATE:20270618
 TRANSP:TRANSPARENT
 SUMMARY:CanIT onTour: Winnipeg 2027
-URL:https://mspoutpost.com/community/events/canit-ontour-winnipeg
+URL:https://mspoutpost.com/community/events/canit-ontour-winnipeg?utm_sourc
+ e=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscription
 LOCATION:Winnipeg\, MB\, Winnipeg\, MB\, CA
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/canit-ontou
- r-winnipeg
+ r-winnipeg?utm_source=msp_events_calendar&utm_medium=referral&utm_campaign
+ =event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:f82611ee-ed07-5233-a604-be08b4b77e80
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270622
 DTEND;VALUE=DATE:20270625
 TRANSP:TRANSPARENT
 SUMMARY:Kaseya Connect Europe 2027
-URL:https://mspoutpost.com/community/events/kaseya-connect-europe-2027
+URL:https://mspoutpost.com/community/events/kaseya-connect-europe-2027?utm_
+ source=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscrip
+ tion
 LOCATION:Congress Center Hamburg\, Hamburg\, DE
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/kaseya-conn
- ect-europe-2027
+ ect-europe-2027?utm_source=msp_events_calendar&utm_medium=referral&utm_cam
+ paign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:71bdcee6-255c-5147-97cd-aa8493c58492
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270625
 TRANSP:TRANSPARENT
 SUMMARY:Microsoft AI Tour: Osaka 2027
-URL:https://mspoutpost.com/community/events/microsoft-ai-tour-osaka
+URL:https://mspoutpost.com/community/events/microsoft-ai-tour-osaka?utm_sou
+ rce=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscriptio
+ n
 LOCATION:Osaka\, Japan\, Osaka\, JP
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/microsoft-a
- i-tour-osaka
+ i-tour-osaka?utm_source=msp_events_calendar&utm_medium=referral&utm_campai
+ gn=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:f8e52729-f244-5787-ae2b-52df4db5106f
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270711
 DTEND;VALUE=DATE:20270714
 TRANSP:TRANSPARENT
 SUMMARY:XChange Security 2027
-URL:https://mspoutpost.com/community/events/xchange-security-2027
+URL:https://mspoutpost.com/community/events/xchange-security-2027?utm_sourc
+ e=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscription
 LOCATION:Tampa\, FL\, Tampa\, FL\, US
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/xchange-sec
- urity-2027
+ urity-2027?utm_source=msp_events_calendar&utm_medium=referral&utm_campaign
+ =event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:21a8bb91-c96f-5ad3-8059-76b3ad88e624
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270727
 DTEND;VALUE=DATE:20270730
 TRANSP:TRANSPARENT
 SUMMARY:ChannelCon 2027
-URL:https://mspoutpost.com/community/events/channelcon-2027
+URL:https://mspoutpost.com/community/events/channelcon-2027?utm_source=msp_
+ events_calendar&utm_medium=referral&utm_campaign=event_subscription
 LOCATION:JW Marriott Orlando Grande Lakes\, Orlando\, FL\, US
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/channelcon-
- 2027
+ 2027?utm_source=msp_events_calendar&utm_medium=referral&utm_campaign=event
+ _subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:349e0a12-46a6-5365-a0b8-dd7f92928e17
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270808
 DTEND;VALUE=DATE:20270811
 TRANSP:TRANSPARENT
 SUMMARY:XChange August 2027
-URL:https://mspoutpost.com/community/events/xchange-august-2027
+URL:https://mspoutpost.com/community/events/xchange-august-2027?utm_source=
+ msp_events_calendar&utm_medium=referral&utm_campaign=event_subscription
 LOCATION:National Harbor\, MD\, National Harbor\, MD\, US
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/xchange-aug
- ust-2027
+ ust-2027?utm_source=msp_events_calendar&utm_medium=referral&utm_campaign=e
+ vent_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:e925d926-aaae-5304-9852-3c383ef3d64c
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270810
 DTEND;VALUE=DATE:20270812
 TRANSP:TRANSPARENT
 SUMMARY:ChannelPro LIVE: Baltimore 2027
-URL:https://mspoutpost.com/community/events/channelpro-live-baltimore-2027
+URL:https://mspoutpost.com/community/events/channelpro-live-baltimore-2027?
+ utm_source=msp_events_calendar&utm_medium=referral&utm_campaign=event_subs
+ cription
 LOCATION:Marriott Owings Mills Metro Centre\, Owings Mills\, MD\, US
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/channelpro-
- live-baltimore-2027
+ live-baltimore-2027?utm_source=msp_events_calendar&utm_medium=referral&utm
+ _campaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:c46d2476-be9b-5d14-af3d-aa3ec6efb8a3
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART:20270824T160000Z
 TRANSP:TRANSPARENT
 SUMMARY:ChannelPro DEEP DIVE: Where the Next Wave of MSP Revenue Is Coming 
  From 2027
 URL:https://mspoutpost.com/community/events/channelpro-deep-dive-where-the-
- next-wave-of-msp-revenue-is-coming-from
+ next-wave-of-msp-revenue-is-coming-from?utm_source=msp_events_calendar&utm
+ _medium=referral&utm_campaign=event_subscription
 LOCATION:Online
 DESCRIPTION:End time unavailable. Check the organizer's schedule.\nEvent de
  tails and registration: https://mspoutpost.com/community/events/channelpro
- -deep-dive-where-the-next-wave-of-msp-revenue-is-coming-from
+ -deep-dive-where-the-next-wave-of-msp-revenue-is-coming-from?utm_source=ms
+ p_events_calendar&utm_medium=referral&utm_campaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:77d67f0e-9078-56b8-88ca-d8f0b7af567e
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270830
 DTEND;VALUE=DATE:20270902
 TRANSP:TRANSPARENT
 SUMMARY:Build IT LIVE 2027
-URL:https://mspoutpost.com/community/events/build-it-live-2027
+URL:https://mspoutpost.com/community/events/build-it-live-2027?utm_source=m
+ sp_events_calendar&utm_medium=referral&utm_campaign=event_subscription
 LOCATION:Hyatt Regency Jersey City on the Hudson\, Jersey City\, NJ\, US
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/build-it-li
- ve-2027
+ ve-2027?utm_source=msp_events_calendar&utm_medium=referral&utm_campaign=ev
+ ent_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:8703a3f7-e40d-560c-896b-f3575501907c
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270830
 DTEND;VALUE=DATE:20270902
 TRANSP:TRANSPARENT
 SUMMARY:IT Nation Connect ANZ 2027
-URL:https://mspoutpost.com/community/events/it-nation-connect-anz-2027
+URL:https://mspoutpost.com/community/events/it-nation-connect-anz-2027?utm_
+ source=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscrip
+ tion
 LOCATION:Crown Metropol Melbourne\, Melbourne\, VIC\, AU
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/it-nation-c
- onnect-anz-2027
+ onnect-anz-2027?utm_source=msp_events_calendar&utm_medium=referral&utm_cam
+ paign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:80e6e52b-328d-5bf0-b565-b95967f16c4e
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270908
 DTEND;VALUE=DATE:20270911
 TRANSP:TRANSPARENT
 SUMMARY:CanITCon 2027
-URL:https://mspoutpost.com/community/events/canitcon-2027
+URL:https://mspoutpost.com/community/events/canitcon-2027?utm_source=msp_ev
+ ents_calendar&utm_medium=referral&utm_campaign=event_subscription
 LOCATION:Victoria Conference Centre\, Victoria\, BC\, CA
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/canitcon-20
- 27
+ 27?utm_source=msp_events_calendar&utm_medium=referral&utm_campaign=event_s
+ ubscription
 END:VEVENT
 BEGIN:VEVENT
 UID:df8cd63e-e74f-50e2-bac2-c6051f551346
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270914
 DTEND;VALUE=DATE:20270916
 TRANSP:TRANSPARENT
 SUMMARY:ChannelPro DEFEND: Dallas 2027
-URL:https://mspoutpost.com/community/events/channelpro-defend-dallas-2027
+URL:https://mspoutpost.com/community/events/channelpro-defend-dallas-2027?u
+ tm_source=msp_events_calendar&utm_medium=referral&utm_campaign=event_subsc
+ ription
 LOCATION:Renaissance Dallas Richardson\, Richardson\, TX\, US
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/channelpro-
- defend-dallas-2027
+ defend-dallas-2027?utm_source=msp_events_calendar&utm_medium=referral&utm_
+ campaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:e1b19355-3ad2-5f69-afbb-eeec69af4089
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270920
 DTEND;VALUE=DATE:20270923
 TRANSP:TRANSPARENT
 SUMMARY:N-able Empower 2027
-URL:https://mspoutpost.com/community/events/n-able-empower-2027
+URL:https://mspoutpost.com/community/events/n-able-empower-2027?utm_source=
+ msp_events_calendar&utm_medium=referral&utm_campaign=event_subscription
 LOCATION:Fairmont Scottsdale Princess\, Scottsdale\, AZ\, US
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/n-able-empo
- wer-2027
+ wer-2027?utm_source=msp_events_calendar&utm_medium=referral&utm_campaign=e
+ vent_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:d5e0cc9d-2099-55c9-92d9-fa7ca13fb237
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20270927
 DTEND;VALUE=DATE:20270930
 TRANSP:TRANSPARENT
 SUMMARY:MSP Summit 2027
-URL:https://mspoutpost.com/community/events/msp-summit-2027
+URL:https://mspoutpost.com/community/events/msp-summit-2027?utm_source=msp_
+ events_calendar&utm_medium=referral&utm_campaign=event_subscription
 LOCATION:Gaylord Palms Resort\, Orlando\, FL\, US
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/msp-summit-
- 2027
+ 2027?utm_source=msp_events_calendar&utm_medium=referral&utm_campaign=event
+ _subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:7d5ce2bf-c915-5e6a-950e-263623ffd57e
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20271005
 DTEND;VALUE=DATE:20271007
 TRANSP:TRANSPARENT
 SUMMARY:ChannelPro LIVE: Boston 2027
-URL:https://mspoutpost.com/community/events/channelpro-live-boston-2027
+URL:https://mspoutpost.com/community/events/channelpro-live-boston-2027?utm
+ _source=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscri
+ ption
 LOCATION:Renaissance Framingham Hotel and Conference Center\, Framingham\, 
  MA\, US
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/channelpro-
- live-boston-2027
+ live-boston-2027?utm_source=msp_events_calendar&utm_medium=referral&utm_ca
+ mpaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:870c519e-31b7-5478-9448-7d99ca71555d
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20271012
 DTEND;VALUE=DATE:20271015
 TRANSP:TRANSPARENT
 SUMMARY:IT Sales and Marketing Boot Camp 2027
 URL:https://mspoutpost.com/community/events/it-sales-and-marketing-boot-cam
- p-2027
+ p-2027?utm_source=msp_events_calendar&utm_medium=referral&utm_campaign=eve
+ nt_subscription
 LOCATION:IT Sales and Marketing Boot Camp 2027\, To Be Announced
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/it-sales-an
- d-marketing-boot-camp-2027
+ d-marketing-boot-camp-2027?utm_source=msp_events_calendar&utm_medium=refer
+ ral&utm_campaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:884996ac-d632-55df-a8f2-dfe4f4a4b023
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART:20271019T160000Z
 TRANSP:TRANSPARENT
 SUMMARY:ChannelPro DEEP DIVE: Pricing and Bundling Your Services to Maximiz
  e Profits 2027
 URL:https://mspoutpost.com/community/events/channelpro-deep-dive-pricing-an
- d-bundling-your-services-to-maximize-profits
+ d-bundling-your-services-to-maximize-profits?utm_source=msp_events_calenda
+ r&utm_medium=referral&utm_campaign=event_subscription
 LOCATION:Online
 DESCRIPTION:End time unavailable. Check the organizer's schedule.\nEvent de
  tails and registration: https://mspoutpost.com/community/events/channelpro
- -deep-dive-pricing-and-bundling-your-services-to-maximize-profits
+ -deep-dive-pricing-and-bundling-your-services-to-maximize-profits?utm_sour
+ ce=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:11b61b42-fd37-5e7a-96eb-8e469e6111a1
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20271026
 DTEND;VALUE=DATE:20271029
 TRANSP:TRANSPARENT
 SUMMARY:GTIA ChannelCon EMEA 2027
-URL:https://mspoutpost.com/community/events/gtia-channelcon-emea-2027
+URL:https://mspoutpost.com/community/events/gtia-channelcon-emea-2027?utm_s
+ ource=msp_events_calendar&utm_medium=referral&utm_campaign=event_subscript
+ ion
 LOCATION:Birmingham\, United Kingdom\, Birmingham\, GB
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/gtia-channe
- lcon-emea-2027
+ lcon-emea-2027?utm_source=msp_events_calendar&utm_medium=referral&utm_camp
+ aign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:56b68a79-fc44-54ee-9b62-dd907661c047
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART;VALUE=DATE:20271109
 DTEND;VALUE=DATE:20271111
 TRANSP:TRANSPARENT
 SUMMARY:ChannelPro DEFEND: Irvine 2027
-URL:https://mspoutpost.com/community/events/channelpro-defend-irvine-2027
+URL:https://mspoutpost.com/community/events/channelpro-defend-irvine-2027?u
+ tm_source=msp_events_calendar&utm_medium=referral&utm_campaign=event_subsc
+ ription
 LOCATION:Hyatt Regency Irvine\, Irvine\, CA\, US
 DESCRIPTION:Date only. Check the organizer's schedule for times.\nEvent det
  ails and registration: https://mspoutpost.com/community/events/channelpro-
- defend-irvine-2027
+ defend-irvine-2027?utm_source=msp_events_calendar&utm_medium=referral&utm_
+ campaign=event_subscription
 END:VEVENT
 BEGIN:VEVENT
 UID:4ade8e16-d4e7-56a2-9410-4d5f6b6d19ea
-DTSTAMP:20261203T221802Z
+DTSTAMP:20261203T222024Z
 DTSTART:20271207T170000Z
 TRANSP:TRANSPARENT
 SUMMARY:ChannelPro DEEP DIVE: Cyber Insurance and Compliance Open New Reven
  ue Streams for MSPs 2027
 URL:https://mspoutpost.com/community/events/channelpro-deep-dive-cyber-insu
- rance-and-compliance-open-new-revenue-streams-for-msps
+ rance-and-compliance-open-new-revenue-streams-for-msps?utm_source=msp_even
+ ts_calendar&utm_medium=referral&utm_campaign=event_subscription
 LOCATION:Online
 DESCRIPTION:End time unavailable. Check the organizer's schedule.\nEvent de
  tails and registration: https://mspoutpost.com/community/events/channelpro
  -deep-dive-cyber-insurance-and-compliance-open-new-revenue-streams-for-msp
- s
+ s?utm_source=msp_events_calendar&utm_medium=referral&utm_campaign=event_su
+ bscription
 END:VEVENT
 END:VCALENDAR
