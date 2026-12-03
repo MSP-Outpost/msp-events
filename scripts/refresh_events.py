@@ -1,0 +1,242 @@
+"""Refresh the public calendar from MSP Outpost's published event pages (stdlib only)."""
+import json
+import re
+import time
+from concurrent.futures import ThreadPoolExecutor
+from datetime import date, datetime, timezone
+from html import escape
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.error import HTTPError, URLError
+from urllib.parse import urljoin
+from urllib.request import Request, urlopen
+from xml.etree import ElementTree
+
+ROOT = Path(__file__).resolve().parents[1]
+ORIGIN = "https://mspoutpost.com"
+HUB = ORIGIN + "/community/events"
+EDITION = re.compile(re.escape(HUB) + r"/[a-z0-9-]+")
+SERIES = re.compile(re.escape(HUB) + r"/series/[a-z0-9-]+")
+MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
+
+
+class Page(HTMLParser):
+    def __init__(self, html):
+        super().__init__()
+        self.canonical = None
+        self.links = set()
+        self.graph = []
+        self.json_text = None
+        self.feed(html)
+
+    def handle_starttag(self, tag, attrs):
+        attr = dict(attrs)
+        href = attr.get("href")
+        if tag == "a" and href:
+            self.links.add(urljoin(ORIGIN, href))
+        if tag == "link" and attr.get("rel") == "canonical" and href:
+            self.canonical = urljoin(ORIGIN, href)
+        if tag == "script" and attr.get("type") == "application/ld+json":
+            self.json_text = []
+
+    def handle_data(self, text):
+        if self.json_text is not None:
+            self.json_text.append(text)
+
+    def handle_endtag(self, tag):
+        if tag == "script" and self.json_text is not None:
+            obj = json.loads("".join(self.json_text))
+            self.graph.extend(obj.get("@graph", [obj]) if isinstance(obj, dict) else obj)
+            self.json_text = None
+
+
+def get(url):
+    for attempt in range(3):
+        try:
+            request = Request(url, headers={"User-Agent": "MSP-Outpost-Events/1.0 (+https://github.com/MSP-Outpost/msp-events)"})
+            with urlopen(request, timeout=45) as response:
+                return response.read().decode("utf-8")
+        except HTTPError as error:
+            if error.code in (404, 410):
+                return None
+            if error.code not in (408, 429, 500, 502, 503, 504) or attempt == 2:
+                raise
+        except (TimeoutError, URLError):
+            if attempt == 2:
+                raise
+        time.sleep(2 ** (attempt + 1))
+
+
+def parse_stamp(value):
+    """Keep all-day dates and the venue's published UTC offset distinct."""
+    if "T" not in value:
+        return date.fromisoformat(value)
+    parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    if parsed.utcoffset() is None:
+        raise ValueError(f"Event time has no UTC offset: {value}")
+    return parsed
+
+
+def display_date(start, end):
+    a, b = date.fromisoformat(start[:10]), date.fromisoformat((end or start)[:10])
+    label = lambda d: f"{MONTHS[d.month - 1]} {d.day}"
+    if a == b:
+        return f"{label(a)}, {a.year}"
+    if a.year != b.year:
+        return f"{label(a)}, {a.year} to {label(b)}, {b.year}"
+    return f"{label(a)} to {b.day if a.month == b.month else label(b)}, {b.year}"
+
+
+def event(url, html):
+    page = Page(html)
+    nodes = [n for n in page.graph if n.get("@type") == "Event"]
+    if len(nodes) != 1 or not EDITION.fullmatch(page.canonical or ""):
+        raise ValueError("Missing published canonical Event on " + url)
+    obj = nodes[0]
+    if obj.get("url") != page.canonical or not obj.get("name"):
+        raise ValueError("Event identity disagrees with its page: " + url)
+    start, end = obj["startDate"], obj.get("endDate")
+    parse_stamp(start)
+    if end:
+        parse_stamp(end)
+    status = obj["eventStatus"].rsplit("/", 1)[-1].removeprefix("Event")
+    attendance = obj["eventAttendanceMode"].rsplit("/", 1)[-1].removesuffix("EventAttendanceMode")
+    places = obj["location"] if isinstance(obj["location"], list) else [obj["location"]]
+    physical = next((p for p in places if p.get("@type") == "Place"), {})
+    address = physical.get("address", {})
+    location = ", ".join(filter(None, [address.get(k) for k in ("addressLocality", "addressRegion", "addressCountry")]))
+    row = {"name": obj["name"], "date": display_date(start, end), "start": start, "end": end,
+           "location": location or ("Online" if attendance == "Online" else physical.get("name")),
+           "venue": physical.get("name"), "attendance": attendance, "status": status, "url": page.canonical}
+    series = sorted(h for h in page.links if SERIES.fullmatch(h))
+    if len(series) > 1:
+        raise ValueError("Ambiguous series on " + url)
+    if series:
+        row["series_url"] = series[0]
+    return row
+
+
+def period(row, now):
+    if row["status"] in ("Cancelled", "Postponed"):
+        return row["status"]
+    start = parse_stamp(row["start"])
+    end = parse_stamp(row["end"]) if row["end"] else None
+    if isinstance(end, datetime) and now >= end:
+        return "Past"
+    if not isinstance(end, datetime):
+        # Without a published end time, keep the last listed calendar day.
+        day = (end or start).isoformat()[:10]
+        today = now.astimezone(start.tzinfo).date() if isinstance(start, datetime) else now.date()
+        if day < today.isoformat():
+            return "Past"
+    if isinstance(start, datetime):
+        started = start <= now
+    else:
+        started = start <= now.date()
+    return "In progress" if started else "Upcoming"
+
+
+def collect(previous, now, fetch=get):
+    xml = ElementTree.fromstring(fetch(ORIGIN + "/sitemap.xml"))
+    if xml.tag.rsplit("}", 1)[-1] != "urlset":
+        raise ValueError("Expected the published URL sitemap")
+    listed = {node.text for node in xml.findall("{*}url/{*}loc") if EDITION.fullmatch(node.text or "")}
+    hub = Page(fetch(HUB))
+    hub_events = {href for href in hub.links if EDITION.fullmatch(href) and href != HUB + "/new"}
+    if not listed or not hub_events or hub.canonical != HUB:
+        raise ValueError("Incomplete public calendar discovery; keeping previous exports")
+    sources = listed | hub_events
+    old = {r["url"]: r for r in previous}
+    urls = sorted(sources | old.keys())
+    if any(not EDITION.fullmatch(url) for url in urls):
+        raise ValueError("Unexpected source URL")
+    rows, missing = {}, {}
+    def read(url):
+        return url, fetch(url)
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        for url, html in pool.map(read, urls):
+            if html is None:
+                if url in sources:
+                    raise ValueError("Advertised event is unavailable: " + url)
+                missing[url] = old[url]
+                continue
+            row = event(url, html)
+            canonical = row["url"]
+            if canonical in rows and rows[canonical] != row:
+                raise ValueError("Conflicting editions at " + canonical)
+            rows[canonical] = row
+    active, archive = [], []
+    for row in rows.values():
+        category = period(row, now)
+        if category in ("Upcoming", "In progress"):
+            active.append(row)
+        else:
+            archive.append(dict(row, archive_reason=category))
+    for url, row in missing.items():
+        if url not in rows:
+            archive.append(dict(row, archive_reason="No current public listing"))
+    def sort_key(row, field):
+        value = row.get(field) or row["start"]
+        stamp = parse_stamp(value)
+        within_day = stamp.timestamp() if isinstance(stamp, datetime) else float("-inf")
+        return value[:10], within_day, row["name"].casefold(), row["url"]
+    active.sort(key=lambda row: sort_key(row, "start"))
+    archive.sort(key=lambda row: sort_key(row, "end"), reverse=True)
+    return active, archive
+
+
+def cell(value):
+    return escape(str(value or "Location to be announced"), quote=False).replace("|", r"\|").replace("[", r"\[").replace("]", r"\]").replace("\n", " ")
+
+
+def table(rows):
+    lines = ["| Event | Date | Location | Series |", "| --- | --- | --- | --- |"]
+    for row in rows:
+        series = f"[All dates]({row['series_url']})" if row.get("series_url") else ""
+        lines.append(f"| [{cell(row['name'])}]({row['url']}) | {row['date']} | {cell(row['location'])} | {series} |")
+    return "\n".join(lines)
+
+
+def readme(active, archive, now):
+    day = now.strftime("%B %d, %Y").replace(" 0", " ")
+    when = now.strftime("%H:%M UTC")
+    ongoing = [r for r in active if period(r, now) == "In progress"]
+    upcoming = [r for r in active if period(r, now) == "Upcoming"]
+    sections = ["# MSP Events", f"Conferences, vendor events and meetups for managed service providers from the [MSP Outpost events calendar]({HUB}).",
+                f"Updated {day} at {when}. {len(ongoing)} in progress and {len(upcoming)} upcoming. Each edition links to dates, venue and registration details on MSP Outpost.",
+                "[Download upcoming and in-progress events as JSON](events.json) · [Download the dated archive](archive.json)"]
+    if ongoing:
+        sections.extend(["## In progress", table(ongoing)])
+    sections.append("## Upcoming events")
+    for month in dict.fromkeys(r["start"][:7] for r in upcoming):
+        sections.extend(["### " + date.fromisoformat(month + "-01").strftime("%B %Y"),
+                         table(r for r in upcoming if r["start"].startswith(month))])
+    if not upcoming:
+        sections.append("The public calendar currently has no future editions with a published date.")
+    recent = [r for r in archive if r["archive_reason"] == "Past"][:10]
+    sections.extend(["## Archive", f"The [archive](archive.json) contains {len(archive)} entries, including past published dates and any editions marked postponed, cancelled or no longer listed."])
+    if recent:
+        sections.extend(["### Most recent past dates", table(recent)])
+    sections.extend(["## Data and corrections",
+                     "The weekly refresh reads each edition’s public structured data. Timed events use the published UTC offset. An end date without a time stays active through that calendar day. Fully date-only entries use the UTC calendar day. A canonical event URL identifies each edition. A series link appears when the edition publishes one.",
+                     "Check the organizer’s current details before booking travel. See [CONTRIBUTING.md](CONTRIBUTING.md) for corrections.",
+                     "## License", "Calendar data is available under [CC BY 4.0](LICENSE). Credit [MSP Outpost](https://mspoutpost.com)."])
+    return "\n\n".join(sections) + "\n"
+
+
+def main():
+    now = datetime.now(timezone.utc).replace(microsecond=0)
+    previous = []
+    for name in ("events.json", "archive.json"):
+        path = ROOT / name
+        if path.exists():
+            previous.extend(json.loads(path.read_text(encoding="utf-8")))
+    active, archive = collect(previous, now)
+    for name, rows in (("events.json", active), ("archive.json", archive)):
+        (ROOT / name).write_text(json.dumps(rows, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    (ROOT / "README.md").write_text(readme(active, archive, now), encoding="utf-8")
+    print(f"Published sources yielded {len(active)} active and {len(archive)} archived editions.")
+
+
+if __name__ == "__main__":
+    main()

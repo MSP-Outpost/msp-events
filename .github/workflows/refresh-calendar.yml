@@ -1,0 +1,31 @@
+name: Refresh the MSP events calendar
+on:
+  schedule:
+    - cron: '17 14 * * 1'
+  workflow_dispatch:
+
+concurrency:
+  group: msp-events-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+      - name: Check calendar parsing and date boundaries
+        run: python3 -B -m unittest discover -s scripts
+      - name: Refresh from public MSP Outpost event pages
+        run: python3 -B scripts/refresh_events.py
+      - name: Publish refreshed calendar files
+        run: |
+          git add -- README.md events.json archive.json
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Refresh the MSP Outpost calendar"
+          git push origin HEAD:main
