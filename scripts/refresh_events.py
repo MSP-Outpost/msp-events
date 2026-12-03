@@ -8,7 +8,7 @@ from html import escape
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.error import HTTPError, URLError
-from urllib.parse import urljoin
+from urllib.parse import urlencode, urljoin
 from urllib.request import Request, urlopen
 from uuid import NAMESPACE_URL, uuid5
 from xml.etree import ElementTree
@@ -19,6 +19,11 @@ HUB = ORIGIN + "/community/events"
 EDITION = re.compile(re.escape(HUB) + r"/[a-z0-9-]+")
 SERIES = re.compile(re.escape(HUB) + r"/series/[a-z0-9-]+")
 FEED_URL = "https://raw.githubusercontent.com/MSP-Outpost/msp-events/main/events.ics"
+FEED_TRACKING_QUERY = urlencode({
+    "utm_source": "msp_events_calendar",
+    "utm_medium": "referral",
+    "utm_campaign": "event_subscription",
+})
 MAX_EDITION_DAYS = 7
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 
@@ -235,8 +240,10 @@ def calendar_feed(active, now):
             omitted.append(row)
             continue
 
-        url = row["url"]
-        lines.extend(["BEGIN:VEVENT", f"UID:{uuid5(NAMESPACE_URL, url)}", f"DTSTAMP:{calendar_stamp(now)}"])
+        canonical = row["url"]
+        # collect() only supplies verified bare canonical edition URLs.
+        url = f"{canonical}?{FEED_TRACKING_QUERY}"
+        lines.extend(["BEGIN:VEVENT", f"UID:{uuid5(NAMESPACE_URL, canonical)}", f"DTSTAMP:{calendar_stamp(now)}"])
         notes = []
         if isinstance(start, datetime):
             lines.append(f"DTSTART:{calendar_stamp(start)}")

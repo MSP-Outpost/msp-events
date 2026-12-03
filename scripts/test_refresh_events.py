@@ -2,6 +2,8 @@ import json
 import unittest
 from datetime import datetime, timedelta, timezone
 from unittest.mock import Mock
+from urllib.parse import parse_qs, urlsplit
+from uuid import NAMESPACE_URL, uuid5
 
 from refresh_events import FEED_URL, HUB, ORIGIN, calendar_feed, collect, display_date, period, readme
 
@@ -85,6 +87,17 @@ class Calendar(unittest.TestCase):
         self.assertIn("DTSTART;VALUE=DATE:20261231\r\nDTEND;VALUE=DATE:20270102", unfolded)
         self.assertIn("DTSTART:20270203T110000Z\r\nTRANSP:TRANSPARENT", unfolded)
         self.assertNotIn(series["url"], unfolded)
+        first_url = next(line.removeprefix("URL:") for line in unfolded.splitlines() if line.startswith("URL:"))
+        parsed = urlsplit(first_url)
+        self.assertEqual(parsed._replace(query="").geturl(), NEW)
+        self.assertEqual(parse_qs(parsed.query), {
+            "utm_source": ["msp_events_calendar"],
+            "utm_medium": ["referral"],
+            "utm_campaign": ["event_subscription"],
+        })
+        self.assertIn(f"UID:{uuid5(NAMESPACE_URL, NEW)}", unfolded)
+        self.assertIn(f"Event details and registration: {first_url}", unfolded)
+        self.assertNotIn("utm_", readme(rows, [], NOW, omitted))
         uids = [line for line in feed.splitlines() if line.startswith(b"UID:")]
         refreshed, _ = calendar_feed([dict(timed, name="Renamed"), dated, mixed], NOW + timedelta(days=7))
         self.assertEqual(uids, [line for line in refreshed.splitlines() if line.startswith(b"UID:")])
