@@ -1,9 +1,9 @@
 import json
 import unittest
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from unittest.mock import Mock
 
-from refresh_events import HUB, ORIGIN, collect, display_date, period, readme
+from refresh_events import FEED_URL, HUB, ORIGIN, calendar_feed, collect, display_date, period, readme
 
 NOW = datetime(2026, 12, 3, 20, tzinfo=timezone.utc)
 OLD, NEW, ALIAS = [HUB + "/" + name for name in ("old", "new", "old-spelling")]
@@ -59,6 +59,38 @@ class Calendar(unittest.TestCase):
         sources[NEW] = None
         with self.assertRaisesRegex(ValueError, "Advertised event is unavailable"):
             collect(previous, NOW, sources.__getitem__)
+
+    def test_calendar_feed(self):
+        def row(url, start, end=None, name="Edition"):
+            return {"url": url, "start": start, "end": end, "name": name, "venue": None,
+                    "location": "São Paulo, BR", "status": "Scheduled", "date": display_date(start, end)}
+
+        name = "É" * 80 + " café, ticket; track\\name\r\nnext"
+        timed = row(NEW, "2027-02-02T08:00:00-08:00", "2027-02-02T10:00:00-08:00", name)
+        dated = row(HUB + "/dated", "2026-12-31", "2027-01-01")
+        mixed = row(HUB + "/mixed", "2027-02-03T12:00:00+01:00", "2027-02-03")
+        series = row(HUB + "/series-edition", "2027-02-05", "2027-06-05")
+        rows = [timed, dated, mixed, series]
+        feed, omitted = calendar_feed(rows, NOW)
+        self.assertEqual(omitted, [series])
+        self.assertTrue(feed.endswith(b"END:VCALENDAR\r\n"))
+        for line in feed.split(b"\r\n"):
+            self.assertLessEqual(len(line), 75)
+            line.decode("utf-8")
+        self.assertNotIn(b"\n", feed.replace(b"\r\n", b""))
+        unfolded = feed.replace(b"\r\n ", b"").decode("utf-8")
+        self.assertIn(r" café\, ticket\; track\\name\nnext", unfolded)
+        self.assertIn(r"LOCATION:São Paulo\, BR", unfolded)
+        self.assertIn("DTSTART:20270202T160000Z\r\nDTEND:20270202T180000Z", unfolded)
+        self.assertIn("DTSTART;VALUE=DATE:20261231\r\nDTEND;VALUE=DATE:20270102", unfolded)
+        self.assertIn("DTSTART:20270203T110000Z\r\nTRANSP:TRANSPARENT", unfolded)
+        self.assertNotIn(series["url"], unfolded)
+        uids = [line for line in feed.splitlines() if line.startswith(b"UID:")]
+        refreshed, _ = calendar_feed([dict(timed, name="Renamed"), dated, mixed], NOW + timedelta(days=7))
+        self.assertEqual(uids, [line for line in refreshed.splitlines() if line.startswith(b"UID:")])
+        self.assertEqual(len(set(uids)), 3)
+        self.assertIn(FEED_URL, readme(rows, [], NOW, omitted))
+        self.assertIn(series["url"], readme(rows, [], NOW, omitted).split("## Upcoming events")[0])
 
     def test_rejects_empty_source(self):
         with self.assertRaisesRegex(ValueError, "Incomplete public calendar"):

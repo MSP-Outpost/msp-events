@@ -2,11 +2,23 @@
 
 Conferences, vendor events and meetups for managed service providers from the [MSP Outpost events calendar](https://mspoutpost.com/community/events).
 
-Updated December 3, 2026 at 20:47 UTC. 3 in progress and 83 upcoming. Each edition links to dates, venue and registration details on MSP Outpost.
+Updated December 3, 2026 at 22:16 UTC. 3 in progress and 83 upcoming. Each edition links to dates, venue and registration details on MSP Outpost.
 
 [Download upcoming and in-progress events as JSON](events.json) · [Download the dated archive](archive.json)
 
 [Download the curated seven-event Q1 2027 planning shortlist as CSV](q1-2027-shortlist.csv). Organizer sources checked December 3, 2026; confirm current details before booking. This selection is maintained separately from the automatic calendar refresh.
+
+## Subscribe to MSP Outpost Events
+
+Copy this URL into your calendar’s subscription settings: `https://raw.githubusercontent.com/MSP-Outpost/msp-events/main/events.ics`
+
+In Apple Calendar, use **File → New Calendar Subscription**. In Google Calendar on the web, use **Other calendars → From URL**. In Outlook on the web, use **Add calendar → Subscribe from web**.
+
+The feed refreshes weekly. Your calendar app controls when updates appear. For a one-time import, open [events.ics](events.ics), choose **Download raw file**, and import it into your calendar.
+
+The feed includes upcoming and ongoing editions. Entries with only a date appear in the all-day row. Check the event page for the organizer’s schedule. Feed entries leave your availability free.
+
+Listings with reversed dates or spans longer than a week stay in the tables below. Current omissions from the feed: [GTIA ITSP Interest Group Series: Margin, Mayhem and Mindset 2026](https://mspoutpost.com/community/events/gtia-itsp-interest-group-series-margin-mayhem-and-mindset).
 
 ## In progress
 

@@ -3,13 +3,14 @@ import json
 import re
 import time
 from concurrent.futures import ThreadPoolExecutor
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from html import escape
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.error import HTTPError, URLError
 from urllib.parse import urljoin
 from urllib.request import Request, urlopen
+from uuid import NAMESPACE_URL, uuid5
 from xml.etree import ElementTree
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -17,6 +18,8 @@ ORIGIN = "https://mspoutpost.com"
 HUB = ORIGIN + "/community/events"
 EDITION = re.compile(re.escape(HUB) + r"/[a-z0-9-]+")
 SERIES = re.compile(re.escape(HUB) + r"/series/[a-z0-9-]+")
+FEED_URL = "https://raw.githubusercontent.com/MSP-Outpost/msp-events/main/events.ics"
+MAX_EDITION_DAYS = 7
 MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 
 
@@ -197,7 +200,67 @@ def table(rows):
     return "\n".join(lines)
 
 
-def readme(active, archive, now):
+def calendar_text(value):
+    value = value.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,")
+    return value.replace("\r\n", "\n").replace("\r", "\n").replace("\n", r"\n")
+
+
+def fold_calendar_line(line):
+    # Fold before a complete UTF-8 character, counting the continuation space.
+    parts, part = [], bytearray()
+    for character in line:
+        encoded = character.encode("utf-8")
+        if len(part) + len(encoded) > 75:
+            parts.append(bytes(part))
+            part = bytearray(b" ")
+        part.extend(encoded)
+    parts.append(bytes(part))
+    return b"\r\n".join(parts)
+
+
+def calendar_stamp(stamp):
+    return stamp.astimezone(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+
+
+def calendar_feed(active, now):
+    lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//MSP Outpost//Events//EN",
+             "CALSCALE:GREGORIAN", "NAME:MSP Outpost Events", "X-WR-CALNAME:MSP Outpost Events"]
+    omitted = []
+    for row in active:
+        start = parse_stamp(row["start"])
+        end = parse_stamp(row["end"]) if row["end"] else None
+        date_span = date.fromisoformat((row["end"] or row["start"])[:10]) - date.fromisoformat(row["start"][:10])
+        if not 0 <= date_span.days < MAX_EDITION_DAYS:
+            # The source can list only the first and last dates of a session series.
+            omitted.append(row)
+            continue
+
+        url = row["url"]
+        lines.extend(["BEGIN:VEVENT", f"UID:{uuid5(NAMESPACE_URL, url)}", f"DTSTAMP:{calendar_stamp(now)}"])
+        notes = []
+        if isinstance(start, datetime):
+            lines.append(f"DTSTART:{calendar_stamp(start)}")
+            if isinstance(end, datetime) and end > start:
+                lines.append(f"DTEND:{calendar_stamp(end)}")
+            else:
+                notes.append("End time unavailable. Check the organizer's schedule.")
+        else:
+            last = end.date() if isinstance(end, datetime) else end or start
+            lines.extend([f"DTSTART;VALUE=DATE:{start:%Y%m%d}",
+                          f"DTEND;VALUE=DATE:{last + timedelta(days=1):%Y%m%d}"])
+            notes.append("Date only. Check the organizer's schedule for times.")
+
+        location = ", ".join(dict.fromkeys(filter(None, [row["venue"], row["location"]])))
+        notes.append(f"Event details and registration: {url}")
+        lines.extend(["TRANSP:TRANSPARENT", f"SUMMARY:{calendar_text(row['name'])}", f"URL:{url}"])
+        if location:
+            lines.append(f"LOCATION:{calendar_text(location)}")
+        lines.extend(["DESCRIPTION:" + calendar_text("\n".join(notes)), "END:VEVENT"])
+    lines.append("END:VCALENDAR")
+    return b"\r\n".join(map(fold_calendar_line, lines)) + b"\r\n", omitted
+
+
+def readme(active, archive, now, omitted=()):
     day = now.strftime("%B %d, %Y").replace(" 0", " ")
     when = now.strftime("%H:%M UTC")
     ongoing = [r for r in active if period(r, now) == "In progress"]
@@ -206,6 +269,14 @@ def readme(active, archive, now):
                 f"Updated {day} at {when}. {len(ongoing)} in progress and {len(upcoming)} upcoming. Each edition links to dates, venue and registration details on MSP Outpost.",
                 "[Download upcoming and in-progress events as JSON](events.json) · [Download the dated archive](archive.json)",
                 "[Download the curated seven-event Q1 2027 planning shortlist as CSV](q1-2027-shortlist.csv). Organizer sources checked December 3, 2026; confirm current details before booking. This selection is maintained separately from the automatic calendar refresh."]
+    sections.extend(["## Subscribe to MSP Outpost Events",
+                     f'Copy this URL into your calendar’s subscription settings: `{FEED_URL}`',
+                     "In Apple Calendar, use **File → New Calendar Subscription**. In Google Calendar on the web, use **Other calendars → From URL**. In Outlook on the web, use **Add calendar → Subscribe from web**.",
+                     "The feed refreshes weekly. Your calendar app controls when updates appear. For a one-time import, open [events.ics](events.ics), choose **Download raw file**, and import it into your calendar.",
+                     "The feed includes upcoming and ongoing editions. Entries with only a date appear in the all-day row. Check the event page for the organizer’s schedule. Feed entries leave your availability free."])
+    if omitted:
+        editions = ", ".join(f"[{cell(row['name'])}]({row['url']})" for row in omitted)
+        sections.append(f"Listings with reversed dates or spans longer than a week stay in the tables below. Current omissions from the feed: {editions}.")
     if ongoing:
         sections.extend(["## In progress", table(ongoing)])
     sections.append("## Upcoming events")
@@ -233,9 +304,11 @@ def main():
         if path.exists():
             previous.extend(json.loads(path.read_text(encoding="utf-8")))
     active, archive = collect(previous, now)
+    feed, omitted = calendar_feed(active, now)
     for name, rows in (("events.json", active), ("archive.json", archive)):
         (ROOT / name).write_text(json.dumps(rows, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    (ROOT / "README.md").write_text(readme(active, archive, now), encoding="utf-8")
+    (ROOT / "events.ics").write_bytes(feed)
+    (ROOT / "README.md").write_text(readme(active, archive, now, omitted), encoding="utf-8")
     print(f"Published sources yielded {len(active)} active and {len(archive)} archived editions.")
 
 
