@@ -2,7 +2,7 @@
 
 Conferences, vendor events and meetups for managed service providers from the [MSP Outpost events calendar](https://mspoutpost.com/community/events).
 
-Updated December 3, 2026 at 22:21 UTC. 3 in progress and 83 upcoming. Each edition links to dates, venue and registration details on MSP Outpost.
+Updated December 3, 2026 at 23:50 UTC. 3 in progress and 83 upcoming. Each edition links to dates, venue and registration details on MSP Outpost.
 
 [Download upcoming and in-progress events as JSON](events.json) · [Download the dated archive](archive.json)
 
@@ -50,7 +50,6 @@ Listings with reversed dates or spans longer than a week stay in the tables belo
 | [Microsoft AI Tour: Madrid 2027](https://mspoutpost.com/community/events/microsoft-ai-tour-madrid) | Jan 14, 2027 | Madrid, ES | [All dates](https://mspoutpost.com/community/events/series/microsoft-ai-tour) |
 | [Microsoft AI Tour: Taipei 2027](https://mspoutpost.com/community/events/microsoft-ai-tour-taipei) | Jan 20, 2027 | Taipei, TW | [All dates](https://mspoutpost.com/community/events/series/microsoft-ai-tour) |
 | [The 20 MSP Summit 2027](https://mspoutpost.com/community/events/the-20-msp-summit-2027) | Jan 20 to 21, 2027 | Plano, TX, US |  |
-| [GROWCON 2027](https://mspoutpost.com/community/events/growcon-2027) | Jan 20 to 22, 2027 | Pinellas Park, FL, US |  |
 | [ChannelPro DEFEND: Orlando 2027](https://mspoutpost.com/community/events/channelpro-defend-orlando-2027) | Jan 26 to 27, 2027 | Orlando, FL, US | [All dates](https://mspoutpost.com/community/events/series/channelpro-defend) |
 
 ### February 2027
@@ -62,6 +61,7 @@ Listings with reversed dates or spans longer than a week stay in the tables belo
 | [Microsoft AI Tour: Sydney 2027](https://mspoutpost.com/community/events/microsoft-ai-tour-sydney) | Feb 4, 2027 | Sydney, NSW, AU | [All dates](https://mspoutpost.com/community/events/series/microsoft-ai-tour) |
 | [Canada’s 50 Best Managed IT Companies, Reseller Choice and Women in Tech Awards 2027](https://mspoutpost.com/community/events/canada-s-50-best-managed-it-companies-reseller-choice-and-women-in-tech-awards) | Feb 4, 2027 | Toronto, ON, CA |  |
 | [MSP Expo 2027](https://mspoutpost.com/community/events/msp-expo-2027) | Feb 9 to 11, 2027 | Fort Lauderdale, FL, US |  |
+| [GROWCON 2027](https://mspoutpost.com/community/events/growcon-2027) | Feb 9 to 10, 2027 | Fort Lauderdale, FL, US |  |
 | [Microsoft AI Tour: Johannesburg 2027](https://mspoutpost.com/community/events/microsoft-ai-tour-johannesburg) | Feb 10, 2027 | Johannesburg, ZA | [All dates](https://mspoutpost.com/community/events/series/microsoft-ai-tour) |
 | [Microsoft AI Tour: Mumbai 2027](https://mspoutpost.com/community/events/microsoft-ai-tour-mumbai) | Feb 10, 2027 | Mumbai, IN | [All dates](https://mspoutpost.com/community/events/series/microsoft-ai-tour) |
 | [Microsoft AI Tour: Bengaluru 2027](https://mspoutpost.com/community/events/microsoft-ai-tour-bengaluru) | Feb 15, 2027 | Bengaluru, IN | [All dates](https://mspoutpost.com/community/events/series/microsoft-ai-tour) |
