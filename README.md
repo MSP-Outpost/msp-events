@@ -6,6 +6,8 @@ Updated December 3, 2026 at 20:47 UTC. 3 in progress and 83 upcoming. Each editi
 
 [Download upcoming and in-progress events as JSON](events.json) · [Download the dated archive](archive.json)
 
+[Download the curated seven-event Q1 2027 planning shortlist as CSV](q1-2027-shortlist.csv). Organizer sources checked December 3, 2026; confirm current details before booking. This selection is maintained separately from the automatic calendar refresh.
+
 ## In progress
 
 | Event | Date | Location | Series |

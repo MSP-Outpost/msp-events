@@ -204,7 +204,8 @@ def readme(active, archive, now):
     upcoming = [r for r in active if period(r, now) == "Upcoming"]
     sections = ["# MSP Events", f"Conferences, vendor events and meetups for managed service providers from the [MSP Outpost events calendar]({HUB}).",
                 f"Updated {day} at {when}. {len(ongoing)} in progress and {len(upcoming)} upcoming. Each edition links to dates, venue and registration details on MSP Outpost.",
-                "[Download upcoming and in-progress events as JSON](events.json) · [Download the dated archive](archive.json)"]
+                "[Download upcoming and in-progress events as JSON](events.json) · [Download the dated archive](archive.json)",
+                "[Download the curated seven-event Q1 2027 planning shortlist as CSV](q1-2027-shortlist.csv). Organizer sources checked December 3, 2026; confirm current details before booking. This selection is maintained separately from the automatic calendar refresh."]
     if ongoing:
         sections.extend(["## In progress", table(ongoing)])
     sections.append("## Upcoming events")
