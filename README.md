@@ -2,7 +2,7 @@
 
 Conferences, vendor events and meetups for managed service providers from the [MSP Outpost events calendar](https://mspoutpost.com/community/events).
 
-Updated December 3, 2026 at 22:18 UTC. 3 in progress and 83 upcoming. Each edition links to dates, venue and registration details on MSP Outpost.
+Updated December 3, 2026 at 22:21 UTC. 3 in progress and 83 upcoming. Each edition links to dates, venue and registration details on MSP Outpost.
 
 [Download upcoming and in-progress events as JSON](events.json) · [Download the dated archive](archive.json)
 
