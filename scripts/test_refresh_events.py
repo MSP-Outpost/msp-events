@@ -71,6 +71,9 @@ class Calendar(unittest.TestCase):
         timed = row(NEW, "2027-02-02T08:00:00-08:00", "2027-02-02T10:00:00-08:00", name)
         dated = row(HUB + "/dated", "2026-12-31", "2027-01-01")
         mixed = row(HUB + "/mixed", "2027-02-03T12:00:00+01:00", "2027-02-03")
+        timed["venue"] = "São Paulo"
+        dated["venue"] = "SÃO PAULO, BR"
+        mixed["venue"] = "São Paulo Convention Center"
         series = row(HUB + "/series-edition", "2027-02-05", "2027-06-05")
         rows = [timed, dated, mixed, series]
         feed, omitted = calendar_feed(rows, NOW)
@@ -82,7 +85,8 @@ class Calendar(unittest.TestCase):
         self.assertNotIn(b"\n", feed.replace(b"\r\n", b""))
         unfolded = feed.replace(b"\r\n ", b"").decode("utf-8")
         self.assertIn(r" café\, ticket\; track\\name\nnext", unfolded)
-        self.assertIn(r"LOCATION:São Paulo\, BR", unfolded)
+        self.assertEqual(unfolded.count("LOCATION:São Paulo\\, BR\r\n"), 2)
+        self.assertIn(r"LOCATION:São Paulo Convention Center\, São Paulo\, BR", unfolded)
         self.assertIn("DTSTART:20270202T160000Z\r\nDTEND:20270202T180000Z", unfolded)
         self.assertIn("DTSTART;VALUE=DATE:20261231\r\nDTEND;VALUE=DATE:20270102", unfolded)
         self.assertIn("DTSTART:20270203T110000Z\r\nTRANSP:TRANSPARENT", unfolded)

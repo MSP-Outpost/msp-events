@@ -257,7 +257,13 @@ def calendar_feed(active, now):
                           f"DTEND;VALUE=DATE:{last + timedelta(days=1):%Y%m%d}"])
             notes.append("Date only. Check the organizer's schedule for times.")
 
-        location = ", ".join(dict.fromkeys(filter(None, [row["venue"], row["location"]])))
+        venue, location = row["venue"], row["location"]
+        if venue and location:
+            same_place = location.casefold() == venue.casefold()
+            within_place = location.casefold().startswith(venue.casefold() + ", ")
+            if same_place or within_place:
+                venue = None
+        location = ", ".join(filter(None, [venue, location]))
         notes.append(f"Event details and registration: {url}")
         lines.extend(["TRANSP:TRANSPARENT", f"SUMMARY:{calendar_text(row['name'])}", f"URL:{url}"])
         if location:
